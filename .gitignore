@@ -1,0 +1,21 @@
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Python caches & artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+
+# Generated telemetry & pipeline outputs
+# (Re-generated deterministically via: python run_pipeline.py --generate-data --horizon 5 --benchmark)
+data/
+outputs/
+
+# OS / IDE files
+.DS_Store
+.vscode/
+.idea/

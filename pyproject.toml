@@ -1,0 +1,9 @@
+[project]
+name = "engine-telemetry-forecasting"
+version = "0.1.0"
+description = "Engine Telemetry Time-Series Forecasting & Anomaly Detection"
+requires-python = ">=3.10"
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
